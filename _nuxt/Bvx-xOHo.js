@@ -1,0 +1,1 @@
+import{Fr as e,Yn as t,_n as n,qr as r,vr as i}from"#entry";import{t as a}from"./Bp9ySSXy.js";import o from"./B-LufJnf.js";var s={__name:`ProseNote`,setup(s){let c=n();return(n,s)=>(i(),t(o,{color:`info`,icon:r(c).ui.icons.info},{default:e(()=>[a(n.$slots,`default`,{mdcUnwrap:`p`})]),_:3},8,[`icon`]))}};export{s as default};

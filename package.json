@@ -35,7 +35,7 @@
     "@nuxt/eslint-config": "1.17.0",
     "@nuxt/fonts": "1.2.2",
     "@nuxt/image": "2.2.1",
-    "@nuxtjs/i18n": "10.7.0",
+    "@nuxtjs/i18n": "10.8.0",
     "@pinia/nuxt": "1.0.3",
     "@types/node": "26.6.11",
     "eslint": "10.16.0",
@@ -52,5 +52,5 @@
     "vue-tsc": "3.3.14",
     "wrangler": "4.170.0"
   },
-  "packageManager": "pnpm@12.25.1"
+  "packageManager": "pnpm@12.26.0"
 }

@@ -1,0 +1,1 @@
+export{M as createArchitectureServices}from"./PbQcJ35o.js";import"./CKDZ9RI0.js";

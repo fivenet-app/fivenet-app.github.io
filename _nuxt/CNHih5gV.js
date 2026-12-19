@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{r as e}from"./uSDECVN8.js";import{$n as t,Cr as n,F as r,L as i,Xr as a,Yn as o,Yr as s,br as c,yn as l}from"#entry";var u={base:`list-disc ps-6 my-5 marker:text-(--ui-border-accented)`},d=e({default:()=>f}),f={__name:`ProseUl`,props:{class:{type:null,required:!1},ui:{type:Object,required:!1}},setup(e){let d=i(`prose.ul`,e),f=l(),p=o(()=>r({extend:u,...f.ui?.prose?.ul||{}}));return(e,r)=>(c(),t(`ul`,{class:a(p.value({class:[s(d).ui?.base,s(d).class]}))},[n(e.$slots,`default`)],2))}};export{f as n,d as t};

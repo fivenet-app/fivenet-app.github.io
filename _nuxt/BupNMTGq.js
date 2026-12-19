@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{r as e}from"./uSDECVN8.js";import{$n as t,Cr as n,F as r,L as i,Xr as a,Yn as o,Yr as s,br as c,yn as l}from"#entry";var u={base:`my-5 leading-7 text-pretty`},d=e({default:()=>f}),f={__name:`ProseP`,props:{class:{type:null,required:!1},ui:{type:Object,required:!1}},setup(e){let d=i(`prose.p`,e),f=l(),p=o(()=>r({extend:u,...f.ui?.prose?.p||{}}));return(e,r)=>(c(),t(`p`,{class:a(p.value({class:[s(d).ui?.base,s(d).class]}))},[n(e.$slots,`default`)],2))}};export{f as n,d as t};

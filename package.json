@@ -30,7 +30,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@chevrotain/regexp-to-ast": "13.4.0",
+    "@chevrotain/regexp-to-ast": "13.5.0",
     "@nuxt/eslint": "1.17.0",
     "@nuxt/eslint-config": "1.17.0",
     "@nuxt/fonts": "1.2.2",

@@ -232,8 +232,8 @@ importers:
         version: 4.6.7
     devDependencies:
       '@chevrotain/regexp-to-ast':
-        specifier: 13.4.0
-        version: 13.4.0
+        specifier: 13.5.0
+        version: 13.5.0
       '@nuxt/eslint':
         specifier: 1.17.0
         version: 1.17.0(@nuxt/schema@4.7.1)(@typescript-eslint/utils@8.72.2(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3))(@vue/compiler-sfc@3.5.46)(confbox@0.3.2)(crossws@0.4.17(srvx@1.0.8))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(oxc-parser@0.154.0)(rolldown@1.3.4)(rollup@4.68.8)(srvx@1.0.8)(supports-color@10.2.2)(typescript@5.9.3)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.4.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
@@ -470,8 +470,8 @@ packages:
   '@chevrotain/regexp-to-ast@13.2.0':
     resolution: {integrity: sha512-kxpUkLtiaK09ph+dib+Yvm+3sWSnuwlo25gqfKRgTPNmF6H7uW4gVkMjaRdtnN783S9sM6vUNWh9CsxYX4QwKw==}
 
-  '@chevrotain/regexp-to-ast@13.4.0':
-    resolution: {integrity: sha512-Og6syQFpDLRRndp3JrnwIYgrOvMF/WVG5rDV29YJTBQr3i0yx1H0h3IhVsD5XlUPCuORnW7fz5a/RXkRugMIEg==}
+  '@chevrotain/regexp-to-ast@13.5.0':
+    resolution: {integrity: sha512-6DurnMd/4eq9+LBxjfi5R9YQImVUm8ENXmmdkm0BMc4bTGTEXwB0LNHNwGoqk+9aRAeYgGfRqx5bKgTcQWmQYQ==}
 
   '@chevrotain/types@13.2.0':
     resolution: {integrity: sha512-7qrYHRlKfWf2AvBfJi5eVOrKAkbxvMFsy/iIHTGIiApNcEecCaVIdR+mIQhyCBsTDJxBz4JWXHMo6krbhR9hVg==}
@@ -7979,7 +7979,7 @@ snapshots:
 
   '@chevrotain/regexp-to-ast@13.2.0': {}
 
-  '@chevrotain/regexp-to-ast@13.4.0': {}
+  '@chevrotain/regexp-to-ast@13.5.0': {}
 
   '@chevrotain/types@13.2.0': {}
 

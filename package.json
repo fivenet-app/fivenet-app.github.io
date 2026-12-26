@@ -18,7 +18,7 @@
     "@iconify-json/mdi": "1.2.3",
     "@iconify-json/simple-icons": "1.2.107",
     "@libsql/client": "0.18.0",
-    "@mermaid-js/layout-elk": "1.0.2",
+    "@mermaid-js/layout-elk": "13.0.0",
     "@nuxt/content": "3.17.1",
     "@nuxt/ui": "4.13.3",
     "better-sqlite3": "13.2.0",

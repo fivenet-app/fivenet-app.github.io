@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@fontsource/public-sans':
-        specifier: 5.3.1
-        version: 5.3.1
+        specifier: 6.0.2
+        version: 6.0.2
       '@iconify-json/flagpack':
         specifier: 1.2.10
         version: 1.2.10
@@ -1117,8 +1117,8 @@ packages:
     peerDependencies:
       vue: '>=3.3.0'
 
-  '@fontsource/public-sans@5.3.1':
-    resolution: {integrity: sha512-6aLgm0nsA6Te51Ej7WEa0GSKavf2o60g6pL+xCgywbbIu8uGCkCfC2VKeekFcBJQ8EWl2KGYdciQmYzKAHiJ7Q==}
+  '@fontsource/public-sans@6.0.2':
+    resolution: {integrity: sha512-AonFgkKHO/HuKfi2/BO4Kij9oKZ53hQfMj2qcqeKuXeqzzywNPFmGhz0M67Cn2Bf18bnhewEhfOL22Zfa3yITA==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -8281,7 +8281,7 @@ snapshots:
       '@floating-ui/utils': 0.2.12
       vue: 3.5.46(typescript@5.9.3)
 
-  '@fontsource/public-sans@5.3.1': {}
+  '@fontsource/public-sans@6.0.2': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
